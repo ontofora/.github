@@ -2,7 +2,7 @@
 
 We are building an open-source tool with which anyone can become a knowledge engineer and an application developer: describe your domain and workflows, and run it as an app. It rests on open standards, RDF 1.2, SPARQL, [SHACL](https://github.com/w3c/data-shapes) and [RML](https://github.com/kg-construct) among them.
 
-The product lives in [workspace](https://github.com/ontofora/workspace).
+The product lives in [ontofora](https://github.com/ontofora/ontofora).
 
 ## How we build it
 

@@ -1,12 +1,12 @@
 # ontofora
 
-We are building an open-source tool with which anyone can become a knowledge engineer and an application developer: describe your domain, and run it as an app. It rests on open standards, SHACL 1.2 and RML 1.2 among them.
+We are building an open-source tool with which anyone can become a knowledge engineer and an application developer: describe your domain, and run it as an app. It rests on open standards, RDF 1.2, SPARQL, [SHACL](https://github.com/w3c/data-shapes) and [RML](https://github.com/kg-construct) among them.
 
 The product lives in [workspace](https://github.com/ontofora/workspace).
 
 ## How we build it
 
-These tools stand alone, and work for any organization and its products. Ours is the first.
+These tools stand alone, and work for any organization and its products.
 
 | Tool | What it does |
 | --- | --- |

@@ -4,7 +4,7 @@ We are building [ontofora](https://github.com/ontofora/ontofora), an open-source
 
 ## How we build it
 
-These tools stand alone, and work for any organization and its products.
+These tools stand alone, and work for any organization and its products. [tools](https://github.com/ontofora/tools) has them side by side.
 
 | Tool | What it does |
 | --- | --- |
